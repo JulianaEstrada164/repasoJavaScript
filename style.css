@@ -1,0 +1,42 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: monospace;
+  background: pink;
+}
+
+.box {
+  background: white;
+  padding: 20px;
+  border-radius: 6px;
+  box-shadow: 0 0 6px gray;
+  text-align: center;
+  width: 250px;
+}
+
+input, button {
+  width: 100%;
+  margin: 6px 0;
+  padding: 8px;
+  border: 1px solid pink;
+  border-radius: 4px;
+  font-family: monospace;
+}
+
+button {
+  background: hotpink;
+  color: white;
+  border: none;
+}
+
+button:hover {
+  background: deeppink;
+}
+
+#msg {
+  color: red;
+  font-size: 14px;
+}

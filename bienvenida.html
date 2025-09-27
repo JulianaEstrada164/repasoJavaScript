@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bienvenida</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bienvenida-container" role="main" id="cajabienvenida">
+    <h1 id="tituloBienvenida">bienvenido!</h1>
+    <p id="mensajeBienvenida">Has ingresado correctamente.</p>
+    <button id="btnCerrar">Cerrar sesión</button>
+  </div>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const usuario = localStorage.getItem('usuario');
+      if (!usuario) {
+        window.location.href = 'index.html';
+        return;
+      }
+      document.getElementById('tituloBienvenida').textContent = `Bienvenida, ${usuario}!`;
+      document.getElementById('mensajeBienvenida').textContent = 'Has ingresado correctamente al sistema.';
+      document.getElementById('btnCerrar').addEventListener('click', () => {
+        try { localStorage.removeItem('usuario'); } catch {}
+        window.location.href = 'index.html';
+      });
+    });
+  </script>
+</body>
+</html>
